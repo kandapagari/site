@@ -5,6 +5,7 @@ import ExperienceCard from '@/components/ui/ExperienceCard';
 
 export const metadata: Metadata = {
   title: 'Experience',
+  alternates: { canonical: '/experience' },
 };
 
 export default function ExperiencePage() {

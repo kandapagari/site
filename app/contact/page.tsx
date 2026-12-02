@@ -8,6 +8,7 @@ import TerminalWindow from '@/components/ui/TerminalWindow';
 
 export const metadata: Metadata = {
   title: 'Contact',
+  alternates: { canonical: '/contact' },
 };
 
 const contacts = [

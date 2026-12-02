@@ -19,20 +19,38 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://kandapagari.me'),
   title: {
     default: 'Pavan Kumar Kandapagari — Foundation Models & Robotics',
     template: '%s | Pavan Kumar Kandapagari',
   },
   description:
       'Team Lead for Foundation Models at Agile Robots SE. Specializing in Vision-Language-Action models, imitation learning, and distributed training for intelligent robotic agents.',
+  alternates: { canonical: '/' },
   openGraph: {
     title: 'Pavan Kumar Kandapagari',
     description:
       'Team Lead for Foundation Models at Agile Robots SE, Munich. Building intelligent robots that see and act.',
-    url: 'https://kandapagari.vercel.app',
+    url: 'https://kandapagari.me',
     siteName: 'Pavan Kumar Kandapagari',
     locale: 'en_US',
     type: 'website',
+    images: [
+      {
+        url: '/og.png',
+        width: 1200,
+        height: 630,
+        alt: 'Pavan Kumar Kandapagari — Foundation Models & Robotics',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    site: '@kandapagari',
+    title: 'Pavan Kumar Kandapagari — Foundation Models & Robotics',
+    description:
+      'Team Lead for Foundation Models at Agile Robots SE. Specializing in Vision-Language-Action models, imitation learning, and distributed training for intelligent robotic agents.',
+    images: ['/og.png'],
   },
   robots: {
     index: true,
@@ -64,17 +82,6 @@ export default function RootLayout({
             `,
           }}
         />
-        {/* SEO Meta Tags */}
-        <meta property="og:title" content="Pavan Kumar Kandapagari — Foundation Models & Robotics" />
-        <meta property="og:description" content="Team Lead for Foundation Models at Agile Robots SE. Specializing in Vision-Language-Action models, imitation learning, and distributed training for intelligent robotic agents." />
-        <meta property="og:image" content="/icon.svg" />
-        <meta property="og:url" content="https://kandapagari.vercel.app" />
-        <meta property="og:type" content="website" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Pavan Kumar Kandapagari — Foundation Models & Robotics" />
-        <meta name="twitter:description" content="Team Lead for Foundation Models at Agile Robots SE. Specializing in Vision-Language-Action models, imitation learning, and distributed training for intelligent robotic agents." />
-        <meta name="twitter:image" content="/icon.svg" />
-        <meta name="twitter:site" content="@kandapagari" />
       </head>
       <body className={`${jetbrainsMono.variable} ${spaceMono.variable} font-sans antialiased`}>
         <div className="crt-overlay" aria-hidden="true" />

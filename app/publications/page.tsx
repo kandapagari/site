@@ -7,6 +7,7 @@ import GoogleScholarIcon from '@/components/ui/GoogleScholarIcon';
 
 export const metadata: Metadata = {
   title: 'Publications',
+  alternates: { canonical: '/publications' },
 };
 
 export default function PublicationsPage() {

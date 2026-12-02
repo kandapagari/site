@@ -13,7 +13,7 @@ Technical peers, ML/robotics community members, collaborators, and conference co
 - **Framework:** Next.js 14 (App Router) + TypeScript
 - **Styling:** Tailwind CSS with CSS custom properties for theming
 - **Animations:** CSS animations + Intersection Observer (no heavy animation libraries)
-- **Deployment:** Vercel at `kandapagari.vercel.app`
+- **Deployment:** Vercel at `kandapagari.me`
 - **VCS:** GitHub
 
 ## Design Direction

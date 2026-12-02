@@ -8,6 +8,7 @@ import { FaPython } from 'react-icons/fa';
 
 export const metadata: Metadata = {
   title: 'About',
+  alternates: { canonical: '/about' },
 };
 
 export default function AboutPage() {
