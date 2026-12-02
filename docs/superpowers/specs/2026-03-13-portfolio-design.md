@@ -136,7 +136,7 @@ Toggle via sun/moon icon in navigation. Persists to `localStorage`. Defaults to 
 - Google Scholar profile link
 
 ### /contact
-- Email: 785pavan@gmail.com
+- Email: kandapagari.pavan@gmail.com
 - Phone: +4915739467478
 - LinkedIn: linkedin.com/in/kandapagari
 - GitHub: github.com/kandapagari

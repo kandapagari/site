@@ -64,10 +64,10 @@ export default function Footer() {
                 pavan.kandapagari@gmail.com
               </a>
               <a
-                href="mailto:785pavan@gmail.com"
+                href="mailto:kandapagari.pavan@gmail.com"
                 className="block transition-colors hover:text-accent"
               >
-                785pavan@gmail.com
+                kandapagari.pavan@gmail.com
               </a>
             </p>
             <p className="mt-4 text-xs text-foreground-secondary">

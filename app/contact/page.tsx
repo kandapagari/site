@@ -15,8 +15,8 @@ const contacts = [
   {
     icon: Mail,
     label: 'email',
-    value: '785pavan@gmail.com',
-    href: 'mailto:785pavan@gmail.com',
+    value: 'kandapagari.pavan@gmail.com',
+    href: 'mailto:kandapagari.pavan@gmail.com',
   },
   {
     icon: Mail,

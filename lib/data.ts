@@ -57,7 +57,7 @@ export const socialLinks = {
   instagram: "https://instagram.com/abhimanyu_pavan",
   youtube: "https://www.youtube.com/@kandapagari",
   twitter: "https://twitter.com/zephyr_347",
-  email: "mailto:785pavan@gmail.com",
+  email: "mailto:kandapagari.pavan@gmail.com",
   email2: "mailto:pavan.kandapagari@gmail.com",
   phone: "tel:+4915739467478",
   phone2: "tel:+918885724125",
