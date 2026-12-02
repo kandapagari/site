@@ -225,7 +225,7 @@ export const projects: Project[] = [
       "Practical Part 5 on fine-tuning a VLA for your own robot: dataset collection, LoRA vs. full fine-tuning, sim-to-real, evaluation, safety, and deployment",
     ],
     tags: ["Book",  "Robotics", "VLA", "Action Models", "Open Access", "Vision-Language-Action"],
-    liveUrl: "https://action-models-book.vercel.app",
+    liveUrl: "https://action-models.kandapagari.me",
     featured: true,
   },
   // ── Featured: Private/proprietary work (write-up only) ──
@@ -449,9 +449,9 @@ export const publications: Publication[] = [
     id: "book-action-models",
     title: "Action Models for Robot Learning",
     authors: ["P. Kandapagari"],
-    venue: "Open-access online textbook — action-models-book.vercel.app",
+    venue: "Open-access online textbook — action-models.kandapagari.me",
     year: 2026,
-    url: "https://action-models-book.vercel.app",
+    url: "https://action-models.kandapagari.me",
     type: "book",
   },
   {
