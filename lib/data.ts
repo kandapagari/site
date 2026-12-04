@@ -85,7 +85,7 @@ export const about = {
     "Multimodal Learning",
     "ML Systems & Inference Infrastructure",
   ],
-  bio: "My journey started in mechanical engineering, pivoted through industrial automation at Amara Raja, and found its home in deep learning and robotics at OVGU Magdeburg. Over four years at Agile Robots, I've grown from a software developer to leading the Foundation Models team, driving the technical strategy for next-generation robotic intelligence.",
+  bio: "My journey started in mechanical engineering, pivoted through industrial automation at Amara Raja, and found its home in deep learning and robotics at OVGU Magdeburg. Over five years at Agile Robots, I've grown from a software developer to leading the Foundation Models team, driving the technical strategy for next-generation robotic intelligence.",
   certifications: [
     "Build Basic Generative Adversarial Networks (GANs) — Coursera / DeepLearning.AI",
     "Data Science Math Skills — Coursera / Duke University",
@@ -557,7 +557,7 @@ export const education: Education[] = [
 // ── Stats for landing page ──
 
 export const stats = [
-  { label: "Years at Agile Robots", value: 4 },
+  { label: "Years at Agile Robots", value: 5 },
   { label: "Original Projects", value: 30 },
   { label: "Patent + Publication + Book", value: 3 },
 ];
